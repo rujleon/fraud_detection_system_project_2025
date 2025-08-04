@@ -1,0 +1,35 @@
+# Environnements virtuels
+.venv/
+
+# Données lourdes ou sensibles
+data/*.csv
+data/*.xlsx
+
+# Models
+models/*
+!models/xgboost_calibrated_model_gid25.pkl
+
+# Ignorer tous les fichiers pickle et joblib sauf dans models/
+*.pkl
+*.joblib
+
+
+
+# Fichiers de test ou versions alternatives de l'application
+app1.py
+app2.py
+app3.py
+app4_calibr.py
+app5_calibr.py
+nano.5690.save
+
+# Autoriser les fichiers/dossiers principaux
+!README.md
+!app.py
+!data/
+!pages/
+!models/
+!processing/
+!requirements.txt
+!process.py
+!process_proba_calibr.py  
