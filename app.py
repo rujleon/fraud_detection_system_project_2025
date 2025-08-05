@@ -51,10 +51,9 @@ def generate_pdf(df):
     # Nom entreprise (à gauche)
     pdf.cell(100, 10, "SmartSecure Bank", ln=0, align="L")
     
-    # Date (à droite) - Utilise la date du 19/07/2025 comme dans l'image
-    # pdf.cell(90, 10, "Date : 19/07/2025", ln=1, align="R")
+    
+    # La date actuelle
     pdf.cell(w=0, h=10, txt=datetime.today().strftime("Date : %d/%m/%Y %H:%M:%S"), ln=True,align="R")
-    # Si vous voulez la date actuelle, utilisez : datetime.today().strftime("Date : %d/%m/%Y")
 
     # Titre centré
     pdf.set_font("Arial", "B", 14)
@@ -72,16 +71,16 @@ def generate_pdf(df):
     # Définir des largeurs de colonne fixes pour un meilleur contrôle visuel
     # Ces largeurs sont ajustées pour correspondre à l'image et assurer la visibilité des textes longs.
     col_widths = {
-        'd_home': 15,
-        'd_ltx': 15,
-        'rat_price': 15,
-        'repeat': 15,
-        'chip': 15,
-        'pin': 15,
-        'online': 15,
-        'predict': 25,  # Augmenté pour "Non Frauduleuse" ou "Frauduleuse"
-        'pbt_f': 15,    # Probabilité de fraude
-        'pbt_nf': 15,   # Probabilité de non-fraude
+        'd_home': 15,   # pour la colonne 'distance_from_home'
+        'd_ltx': 15,    # pour la colonne 'distance_from_last_transaction'
+        'rat_price': 15,# pour la colonne 'ratio_to_median_purchase_price'
+        'repeat': 15,   # pour la colonne 'repeat' qui peut être 1/0
+        'chip': 15,     # pour la colonne 'chip' qui peut être 1/0
+        'pin': 15,      # pour la colonne 'pin' qui peut être 1/0
+        'online': 15,   # pour la colonne 'online' qui peut être 1/0
+        'predict': 25,  # pour la colonne "Non Frauduleuse" ou "Frauduleuse"
+        'pbt_f': 15,    # pour la colonne Probabilité de fraude
+        'pbt_nf': 15,   # pour la colonne Probabilité de non-fraude
         'action': 30    # Pour la colonne 'action' qui peut avoir du texte long
     }
 

@@ -7,7 +7,6 @@ The dataset includes 1,000,000 transactions with features such as distance from 
 ## Project Objectives
 
 - Identify fraudulent transactions using supervised machine learning techniques.
-- Handle data imbalance using SMOTE.
 - Evaluate performance using confusion matrix and classification metrics.
 - Deploy the final model using Streamlit for real-time prediction.
 
